@@ -1,0 +1,1 @@
+"""Standalone Danbooru crawler package."""

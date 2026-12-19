@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "truehero-crawler-danbooru"
+version = "0.1.0"
+description = "Standalone Danbooru reverse-image-search crawler for truehero"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = ["truehero-crawler-core>=0.1.0"]
+
+[project.scripts]
+truehero-crawler-danbooru = "crawler_danbooru.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["crawler_danbooru*"]
+
+[tool.black]
+line-length = 88
+target-version = ["py39"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["F", "I"]
